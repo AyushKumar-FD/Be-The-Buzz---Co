@@ -1,3 +1,8 @@
+import { injectSpeedInsights } from '@vercel/speed-insights';
+
+// Initialize Vercel Speed Insights
+injectSpeedInsights();
+
 document.addEventListener("DOMContentLoaded", () => {
   const overlay = document.querySelector(".overlay");
   const animate = document.querySelectorAll(".animate-up");
