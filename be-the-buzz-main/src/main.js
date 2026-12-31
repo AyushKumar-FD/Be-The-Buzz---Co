@@ -1,3 +1,8 @@
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Analytics
+inject();
+
 document.addEventListener("DOMContentLoaded", () => {
   const overlay = document.querySelector(".overlay");
   const animate = document.querySelectorAll(".animate-up");
